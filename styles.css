@@ -9,11 +9,21 @@ html {
     scroll-behavior: smooth;
 }
 
+:root {
+    --primary-color: #164863;    /* Dark blue */
+    --secondary-color: #427D9D;  /* Medium blue */
+    --accent-color: #9BBEC8;     /* Light blue-gray */
+    --light-color: #DDF2FD;      /* Very light blue */
+    --text-dark: #2d3748;
+    --text-light: #718096;
+    --white: #ffffff;
+}
+
 body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     line-height: 1.6;
-    color: #333;
-    background-color: #ffffff;
+    color: var(--text-dark);
+    background-color: var(--light-color);
 }
 
 .container {
@@ -75,23 +85,21 @@ p {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    color: white;
+    background: var(--primary-color);
 }
 
 .btn-primary:hover {
+    background: var(--secondary-color);
     transform: translateY(-2px);
-    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
 }
 
 .btn-secondary {
-    background: transparent;
-    color: #667eea;
-    border: 2px solid #667eea;
+    border: 2px solid var(--secondary-color);
+    color: var(--secondary-color);
 }
 
 .btn-secondary:hover {
-    background: #667eea;
+    background: var(--secondary-color);
     color: white;
     transform: translateY(-2px);
 }
@@ -106,12 +114,12 @@ p {
     backdrop-filter: blur(10px);
     z-index: 1000;
     transition: all 0.3s ease;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid var(--accent-color);
 }
 
 .header.scrolled {
-    background: rgba(255, 255, 255, 0.98);
-    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    background: var(--white);
+    box-shadow: 0 2px 20px rgba(22, 72, 99, 0.1);
 }
 
 .nav {
@@ -148,7 +156,7 @@ p {
 }
 
 .nav-links a:hover {
-    color: #667eea;
+    color: var(--secondary-color);
 }
 
 .hamburger {
@@ -180,7 +188,7 @@ p {
 /* Hero Section */
 .hero {
     padding: 120px 0 80px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
     color: white;
     text-align: center;
 }
@@ -283,9 +291,9 @@ p {
 
 .skill-category {
     padding: 2rem;
-    background: #f7fafc;
+    background: var(--white);
+    border-left: 4px solid var(--secondary-color);
     border-radius: 12px;
-    border-left: 4px solid #667eea;
 }
 
 .skill-category h3 {
@@ -329,10 +337,10 @@ p {
 }
 
 .project-card {
-    background: white;
-    padding: 2rem;
+    background: var(--white);
     border-radius: 12px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(22, 72, 99, 0.1);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -363,8 +371,8 @@ p {
 }
 
 .project-tags span {
-    background: #e2e8f0;
-    color: #4a5568;
+    background: var(--light-color);
+    color: var(--primary-color);
     padding: 0.25rem 0.75rem;
     border-radius: 12px;
     font-size: 0.75rem;
@@ -482,7 +490,7 @@ p {
 }
 
 .cert-item {
-    background: white;
+    background: var(--white);
     padding: 2rem;
     border-radius: 12px;
     text-align: center;
@@ -491,7 +499,7 @@ p {
 
 .cert-item i {
     font-size: 3rem;
-    color: #667eea;
+    color: var(--secondary-color);
     margin-bottom: 1rem;
 }
 
@@ -509,7 +517,7 @@ p {
 /* Contact Section */
 .contact {
     padding: 80px 0;
-    background: white;
+    background: var(--white);
 }
 
 .contact-intro {
@@ -582,7 +590,7 @@ p {
 .contact-form input:focus,
 .contact-form textarea:focus {
     outline: none;
-    border-color: #667eea;
+    border-color: var(--secondary-color);
 }
 
 .contact-form textarea {
@@ -592,7 +600,7 @@ p {
 
 /* Footer */
 .footer {
-    background: #1a365d;
+    background: var(--primary-color);
     color: white;
     padding: 40px 0 20px;
 }
@@ -633,7 +641,7 @@ p {
 }
 
 .social-links a:hover {
-    background: #667eea;
+    background: var(--secondary-color);
     transform: translateY(-2px);
 }
 

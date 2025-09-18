@@ -24,6 +24,7 @@ A modern, responsive portfolio website designed specifically for Data Architect 
 ## Technologies Used
 
 - **HTML5**: Semantic markup structure
+- **Color Pallet**:https://colorhunt.co/palette/164863427d9d9bbec8ddf2fd
 - **CSS3**: Modern styling with Grid, Flexbox, and animations
 - **JavaScript**: Interactive features and form handling
 - **Font Awesome**: Professional icons
